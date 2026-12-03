@@ -190,6 +190,7 @@ a:focus-visible,
   padding: 28px;
   border: 2px solid var(--leaf-dark);
   border-radius: var(--radius);
+  box-shadow: 10px 10px 0 var(--mango);
 }
 
 .panel h3 {
